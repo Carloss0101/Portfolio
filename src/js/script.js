@@ -8,7 +8,7 @@ const habilidades = [
   { nome: "MongoDB", imagem: "mongo" },
   { nome: "PostgreSQL", imagem: "postgre"},
   { nome: "Sql", imagem: "Sql"},
-  { nome: "React", imagem: "react"},
+  //{ nome: "React", imagem: "react"},
   { nome: "HTML5", imagem: "html" },
   { nome: "CSS3", imagem: "css" },
 ];
