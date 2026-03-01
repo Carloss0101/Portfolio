@@ -43,6 +43,16 @@ const projetos = [
     linkGithub: "https://github.com/Carloss0101/Organizador-Faculdade" 
   },
   { 
+    nome: "Site ATOS e AMOR", 
+    descricao_breve: "Site institucional para ONG Atos e Amor, com informações sobre projetos e doações.",  
+    descricao_completa: "O Site ATOS e AMOR é um site institucional para a ONG Atos e Amor, que oferece informações sobre seus projetos sociais e doações. O site apresenta os objetivos da ONG, detalhes dos projetos em andamento e formas de contribuir com a causa.", 
+    imagem: "atoseamor.png", 
+    tecnologias: [
+    ],
+    linkSite: "https://www.atoseamor.com/", 
+    linkGithub: "https://www.atoseamor.com/" 
+  },
+  { 
     nome: "Gerador de Senhas", 
     descricao_breve: "Um gerador de senhas aleatórias com cópia automática e interface estilizada.",  
     descricao_completa: "Aplicativo que gera senhas aleatórias combinando letras, números e caracteres especiais para garantir segurança. Exibe a senha gerada no centro da tela e permite copiá-la facilmente com um clique. Conta com design moderno, interface responsiva e notificações animadas para melhor usabilidade.", 
