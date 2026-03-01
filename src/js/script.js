@@ -1,13 +1,16 @@
 const habilidades = [
   { nome: "JavaScript", imagem: "js" },
+  { nome: "Golang", imagem: "GO"},
+  { nome: "Java", imagem: "Java"},
   { nome: "Node.Js", imagem: "nodejs" },
   { nome: "Express.Js", imagem: "express" },
   { nome: "APIs REST", imagem: "APIs REST" },
   { nome: "MongoDB", imagem: "mongo" },
+  { nome: "PostgreSQL", imagem: "postgre"},
+  { nome: "Sql", imagem: "Sql"},
+  { nome: "React", imagem: "React"},
   { nome: "HTML5", imagem: "html" },
   { nome: "CSS3", imagem: "css" },
-  { nome: "Canva", imagem: "canva" },
-  { nome: "Trello", imagem: "trello" }
 ];
 
 

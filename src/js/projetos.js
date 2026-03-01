@@ -16,6 +16,16 @@ const projetos = [
     linkGithub: "https://github.com/Carloss0101/CineBlur" 
   },
   { 
+    nome: "Site ATOS e AMOR", 
+    descricao_breve: "Site institucional para ONG Atos e Amor, com informações sobre projetos e doações.",  
+    descricao_completa: "O Site ATOS e AMOR é um site institucional para a ONG Atos e Amor, que oferece informações sobre seus projetos sociais e doações. O site apresenta os objetivos da ONG, detalhes dos projetos em andamento e formas de contribuir com a causa.", 
+    imagem: "atoseamor.png", 
+    tecnologias: [
+    ],
+    linkSite: "https://www.atoseamor.com/", 
+    linkGithub: "https://www.atoseamor.com/" 
+  },
+  { 
     nome: "Organizador Faculdade", 
     descricao_breve: "Site para ajudar estudantes a organizar tarefas acadêmicas de forma simples e eficiente.",  
     descricao_completa: "O Organizador de Faculdade é um site que ajuda estudantes a gerenciar suas tarefas acadêmicas de forma prática e eficiente. Com este sistema, você pode adicionar trabalhos, provas e suas respectivas datas. O site organiza suas tarefas de maneira intuitiva, facilitando o acompanhamento das atividades.", 
@@ -31,16 +41,6 @@ const projetos = [
     ],
     linkSite: "https://www.linkedin.com/feed/update/urn:li:activity:7320219421271105536/", 
     linkGithub: "https://github.com/Carloss0101/Organizador-Faculdade" 
-  },
-  { 
-    nome: "Site ATOS e AMOR", 
-    descricao_breve: "Site institucional para ONG Atos e Amor, com informações sobre projetos e doações.",  
-    descricao_completa: "O Site ATOS e AMOR é um site institucional para a ONG Atos e Amor, que oferece informações sobre seus projetos sociais e doações. O site apresenta os objetivos da ONG, detalhes dos projetos em andamento e formas de contribuir com a causa.", 
-    imagem: "atoseamor.png", 
-    tecnologias: [
-    ],
-    linkSite: "https://www.atoseamor.com/eventos", 
-    linkGithub: "https://www.atoseamor.com/eventos" 
   },
   { 
     nome: "Gerador de Senhas", 
